@@ -1,0 +1,11 @@
+name: numpy-practice
+channels:
+  - defaults
+dependencies:
+  - ipykernel
+  - python=3.11
+  - jupyter
+  - pandas
+  - numpy
+  - matplotlib
+prefix: /home/haze/miniconda3/envs/numpy-practice
